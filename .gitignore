@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets (PCI / Security hygiene)
+.env
+.env.local
+.env.*.local
+
+# Build & Test artifacts
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

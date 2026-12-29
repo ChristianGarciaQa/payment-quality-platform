@@ -1,0 +1,17 @@
+{
+  "name": "payment-quality-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "End-to-end quality engineering platform for payment ecosystems (3DS, TMS, idempotency, PCI DSS v4.0.1).",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "lint": "echo \"Linting will be configured in Milestone 2\"",
+    "test": "echo \"Test suite will be configured in Milestone 2\""
+  }
+}
